@@ -1,0 +1,19 @@
+{
+  "name": "vet-clinic-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ветеринарная клиника — панель управления питомцами",
+  "scripts": {
+    "start": "node server.js",
+    "build:css": "tailwindcss -i ./public/css/input.css -o ./public/css/style.css --minify"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "firebase": "^11.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.4",
+    "tailwindcss": "^4.1.4"
+  }
+}
